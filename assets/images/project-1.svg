@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none" role="img" aria-labelledby="p1Title">
+  <title id="p1Title">Ilustrasi IoT Strong Wind Detection &amp; Early Warning System</title>
+  <rect width="640" height="380" fill="#FAF8FB" />
+  <circle cx="520" cy="80" r="95" fill="#FAC7E1" fill-opacity="0.45" />
+  <circle cx="110" cy="300" r="90" fill="#004AFD" fill-opacity="0.08" />
+  <rect x="86" y="54" width="468" height="272" rx="20" fill="#FFFFFF" stroke="#E9E2EC" stroke-width="2" />
+  <!-- IoT Anemometer + Telegram alert card -->
+  <circle cx="210" cy="180" r="64" fill="#FCEAF4" stroke="#A5467C" stroke-opacity="0.35" stroke-width="2" />
+  <path d="M168 164 C196 164 212 146 226 146 C236 146 244 154 244 164 C244 174 236 182 224 182 H160" stroke="#004AFD" stroke-width="5" stroke-linecap="round" />
+  <path d="M158 194 H238 C248 194 256 202 256 212 C256 222 248 230 238 230 C230 230 224 225 222 218" stroke="#A5467C" stroke-width="5" stroke-linecap="round" />
+  <rect x="312" y="106" width="206" height="58" rx="14" fill="#EFF4FF" stroke="#004AFD" stroke-opacity="0.22" />
+  <circle cx="342" cy="135" r="13" fill="#004AFD" />
+  <rect x="366" y="124" width="110" height="10" rx="5" fill="#1E1B24" fill-opacity="0.75" />
+  <rect x="366" y="142" width="76" height="8" rx="4" fill="#5A5365" fill-opacity="0.4" />
+  <rect x="312" y="180" width="206" height="96" rx="14" fill="#FDF3F8" stroke="#FAC7E1" />
+  <rect x="332" y="202" width="108" height="10" rx="5" fill="#A5467C" />
+  <rect x="332" y="224" width="166" height="32" rx="8" fill="#FFFFFF" />
+  <text x="320" y="314" text-anchor="middle" fill="#5A5365" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600">Slot Screenshot: IoT Wind Warning System (ESP32)</text>
+</svg>

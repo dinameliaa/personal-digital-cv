@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460" fill="none" role="img" aria-labelledby="polaroidPlaceholderTitle">
+  <title id="polaroidPlaceholderTitle">Placeholder Foto Profil Polaroid Dina Amelia Maajid</title>
+  <defs>
+    <linearGradient id="polaroidBg" x1="0" y1="0" x2="420" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8FB" />
+      <stop offset="55%" stop-color="#FCE7F2" />
+      <stop offset="100%" stop-color="#E8F0FF" />
+    </linearGradient>
+    <linearGradient id="silhouette" x1="210" y1="110" x2="210" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#004AFD" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#A5467C" stop-opacity="0.82" />
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="460" fill="url(#polaroidBg)" />
+  <circle cx="88" cy="86" r="76" fill="#FAC7E1" fill-opacity="0.55" />
+  <circle cx="342" cy="356" r="96" fill="#004AFD" fill-opacity="0.1" />
+  <circle cx="210" cy="212" r="126" stroke="#A5467C" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Minimalist portrait silhouette -->
+  <circle cx="210" cy="176" r="56" fill="url(#silhouette)" />
+  <path d="M104 420 C104 322 152 276 210 276 C268 276 316 322 316 420 Z" fill="url(#silhouette)" />
+
+  <!-- Prompt pill -->
+  <rect x="74" y="384" width="272" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.94" stroke="#FAC7E1" />
+  <text x="210" y="410" text-anchor="middle" fill="#1E1B24" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13.5" font-weight="600">
+    Ganti dengan Foto Profil Anda
+  </text>
+</svg>

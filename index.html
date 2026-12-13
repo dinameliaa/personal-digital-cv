@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Dina Amelia Maajid — Personal Digital CV</title>
+  <meta name="description" content="Personal Digital CV Dina Amelia Maajid — Mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang. Industrial Automation (HMI/DCS), Jaringan Komputer, RF/FTTH, IoT, dan Broadcasting." />
+  <meta name="keywords" content="Dina Amelia Maajid, Personal Digital CV, Teknik Telekomunikasi, Politeknik Negeri Semarang, HMI DCS, PT Yokogawa Indonesia, Cisco Packet Tracer, IoT ESP32, Polines TV" />
+  <meta name="author" content="Dina Amelia Maajid" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#A5467C" />
+
+  <!-- [ISI DATA ANDA]: Ganti URL canonical setelah deploy di Vercel -->
+  <link rel="canonical" href="https://dina-amelia-cv.vercel.app/" />
+
+  <!-- Open Graph / Social Media Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Dina Amelia Maajid — Personal Digital CV" />
+  <meta property="og:description" content="Mahasiswa D4 Teknik Telekomunikasi | Industrial Automation (HMI/DCS), Jaringan &amp; Broadcasting." />
+  <meta property="og:url" content="https://dina-amelia-cv.vercel.app/" />
+  <meta property="og:image" content="https://dina-amelia-cv.vercel.app/assets/images/foto-profil.jpeg" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dina Amelia Maajid — Personal Digital CV" />
+  <meta name="twitter:description" content="Personal Digital CV Dina Amelia Maajid — Teknik Telekomunikasi, Industrial Automation, Jaringan &amp; Broadcasting." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Performance: Preconnect & Google Fonts (Montserrat Bold + Inter + Caveat + Courier Prime) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Structured Data (JSON-LD) untuk SEO -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dina Amelia Maajid",
+      "jobTitle": "Mahasiswa D4 Teknik Telekomunikasi | Industrial Automation (HMI/DCS), Jaringan & Broadcasting",
+      "description": "Mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang dengan pengalaman magang otomasi industri (HMI/DCS), proyek jaringan, RF/FTTH, IoT, dan organisasi broadcasting.",
+      "email": "mailto:dinaameliamaajid@gmail.com",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politeknik Negeri Semarang"
+        },
+        {
+          "@type": "HighSchool",
+          "name": "SMA Negeri 8 Semarang"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Semarang",
+        "addressRegion": "Jawa Tengah",
+        "addressCountry": "ID"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/dina-a-maajid/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Aksesibilitas: Skip Link -->
+  <a class="skip-link" href="#profile">Lewati ke konten utama</a>
+
+  <!-- =====================================================================
+       STICKY GLASSMORPHISM NAVBAR
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#profile" class="brand" aria-label="Beranda Personal Digital CV Dina Amelia Maajid">
+        <span class="brand-mark" aria-hidden="true">DA</span>
+        <span class="brand-text">Dina Amelia</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#profile" class="nav-link is-active">Profile</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ===================================================================
+         A. PROFILE (HERO SECTION + POLAROID PHOTO FRAME)
+         =================================================================== -->
+    <section id="profile" class="section hero-section" aria-labelledby="profileHeading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="orb orb-pink"></span>
+        <span class="orb orb-blue"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Politeknik Negeri Semarang · D4 Teknik Telekomunikasi</span>
+          </div>
+
+          <p class="hero-greeting">Halo, saya</p>
+          <h1 id="profileHeading" class="hero-title">Dina Amelia Maajid</h1>
+          <p class="hero-role">
+            Mahasiswa D4 Teknik Telekomunikasi | Jaringan &amp; Broadcasting
+          </p>
+
+          <p class="hero-summary">
+            Berfokus pada bidang jaringan komputer, infrastruktur telekomunikasi, dan broadcasting. Memahami dasar konfigurasi, pengelolaan, serta troubleshooting jaringan.  
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Hubungi Saya</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-soft">Lihat 8 Proyek</a>
+          </div>
+
+          <ul class="hero-meta-list" aria-label="Kontak Singkat">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Semarang, Jawa Tengah</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:dinaameliamaajid@gmail.com">dinaameliamaajid@gmail.com</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <a href="https://www.linkedin.com/in/dina-a-maajid/" target="_blank" rel="noopener noreferrer">linkedin.com/in/dina-a-maajid ↗</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- FOTO PROFIL: POLAROID FRAME -->
+        <div class="hero-polaroid-wrap reveal">
+          <div class="polaroid-stage">
+            <div class="polaroid-tape" aria-hidden="true"></div>
+            <figure class="polaroid-card" tabindex="0" aria-label="Foto profil Dina Amelia Maajid">
+              <div class="polaroid-photo-box">
+                <img
+                  src="assets/images/foto-profil.jpeg"
+                  alt="Foto profil Dina Amelia Maajid"
+                  width="420"
+                  height="460"
+                  fetchpriority="high"
+                  class="polaroid-photo"
+                />
+              </div>
+              <figcaption class="polaroid-caption">
+                Dina Amelia — Telkom '23
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         B. ABOUT ME
+         =================================================================== -->
+    <section id="about" class="section section-alt" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 — Profil</span>
+          <h2 id="aboutHeading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-story reveal">
+            <h3>Tentang Saya</h3>
+            <p class="about-lead-text">
+              Mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang yang memiliki pengalaman magang di bidang otomasi industri serta pengalaman organisasi dalam kegiatan broadcasting kampus.
+            </p>
+            <p>
+              Memiliki pengetahuan dasar mengenai konfigurasi perangkat jaringan, dan troubleshooting. Memiliki pengalaman dalam kegiatan broadcasting kampus yang turut melatih kemampuan komunikasi, kerja sama tim, dan operasional penyiaran. Berkomitmen untuk terus mengembangkan kemampuan teknis serta menambah pengalaman di bidang telekomunikasi.
+            </p>
+            <div class="about-badges">
+              <span class="pill pill-pink">Broadcasting &amp; IoT</span>
+              <span class="pill pill-blue">Jaringan &amp; Linux</span>
+              <span class="pill pill-pink">RF, Antena &amp; FTTH</span>
+              <span class="pill pill-blue">Otomasi Industri (HMI/DCS)</span>
+            </div>
+          </article>
+
+          <aside class="card about-biodata reveal" aria-label="Biodata Diri">
+            <div class="biodata-head">
+              <span class="pill pill-blue">Biodata Singkat</span>
+              <h3>Data Diri</h3>
+            </div>
+            <dl class="biodata-list">
+              <div class="biodata-row">
+                <dt>Nama Lengkap</dt>
+                <dd>Dina Amelia Maajid</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Program Studi</dt>
+                <dd>D4 Teknik Telekomunikasi</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Institusi</dt>
+                <dd>Politeknik Negeri Semarang</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Domisili</dt>
+                <dd>Semarang, Jawa Tengah</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         C. EDUCATION
+         =================================================================== -->
+    <section id="education" class="section" aria-labelledby="educationHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 — Latar Belakang Pendidikan</span>
+          <h2 id="educationHeading" class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-blue" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-title">Politeknik Negeri Semarang</h3>
+                  <p class="timeline-org">D4 Teknik Telekomunikasi — Semarang, Jawa Tengah</p>
+                </div>
+                <span class="pill pill-blue">2023 – sekarang</span>
+              </div>
+              <p class="timeline-desc">
+                Fokus pada Jaringan Komputer, Komunikasi Data, Perancangan Antena, Komunikasi Seluler, dan Internet of Things (IoT).
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-pink" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-title">SMA Negeri 8 Semarang</h3>
+                  <p class="timeline-org">Matematika dan Ilmu Pengetahuan Alam (MIPA) — Semarang, Jawa Tengah</p>
+                </div>
+                <span class="pill pill-pink">2020 – 2023</span>
+              </div>
+              <p class="timeline-desc">
+                Fokus pada pemecahan masalah logis dan analitis melalui Matematika Peminatan, Fisika (Kelistrikan &amp; Gelombang), Kimia &amp; Biologi Dasar, serta TIK.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         D. SKILLS (HARD SKILLS & SOFT SKILLS)
+         =================================================================== -->
+    <section id="skills" class="section section-alt" aria-labelledby="skillsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 — Keahlian</span>
+          <h2 id="skillsHeading" class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-columns">
+          <!-- Kategori 1: Hard Skills -->
+          <article class="card skill-group-card reveal">
+            <div class="skill-group-head">
+              <span class="skill-group-icon tone-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <div>
+                <h3>Hard Skills</h3>
+                <span class="skill-group-sub">Teknis, Otomasi, Jaringan &amp; Produksi</span>
+              </div>
+            </div>
+            <ul class="skill-chip-list">
+              <li class="skill-chip">Microsoft Office Suite (Word, Excel, PowerPoint)</li>
+              <li class="skill-chip">Konfigurasi &amp; Troubleshooting Jaringan</li>
+              <li class="skill-chip">Simulasi &amp; Optimasi Jaringan RF (Atoll, TEMS Investigation)</li>
+              <li class="skill-chip">Produksi Siaran &amp; Broadcasting (Video Switcher &amp; Director)</li>
+              <li class="skill-chip">P&amp;ID Analysis &amp; HMI Graphic Design (DCS)</li>
+            </ul>
+          </article>
+
+          <!-- Kategori 2: Soft Skills -->
+          <article class="card skill-group-card reveal">
+            <div class="skill-group-head">
+              <span class="skill-group-icon tone-pink" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <div>
+                <h3>Soft Skills</h3>
+                <span class="skill-group-sub">Kolaborasi, Komunikasi &amp; Etos Kerja</span>
+              </div>
+            </div>
+            <ul class="skill-chip-list is-soft">
+              <li class="skill-chip">Teamwork &amp; Collaboration</li>
+              <li class="skill-chip">Adaptability</li>
+              <li class="skill-chip">Problem Solving</li>
+              <li class="skill-chip">Communication</li>
+              <li class="skill-chip">Attention to Detail</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         E. EXPERIENCE (MAGANG, ORGANISASI & KEPANITIAAN)
+         =================================================================== -->
+    <section id="experience" class="section" aria-labelledby="experienceHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 — Pengalaman Magang, Organisasi &amp; Kepanitiaan</span>
+          <h2 id="experienceHeading" class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- 1. PT Yokogawa Indonesia -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-blue" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="exp-badge">Pengalaman Magang</span>
+                  <h3 class="timeline-title">MMI Engineer Intern — PT Yokogawa Indonesia</h3>
+                  <p class="timeline-org">Project Delivery Department</p>
+                </div>
+                <span class="pill pill-blue">Maret 2026 – Agustus 2026</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Membantu pembuatan dan penyesuaian grafik Human Machine Interface (HMI) berdasarkan dokumen Piping and Instrumentation Diagram (P&amp;ID) dan referensi desain.</li>
+                <li>Memeriksa kesesuaian tag instrumen, simbol peralatan, dan jalur proses pada grafik HMI dengan dokumen referensi.</li>
+                <li>Mempelajari penggunaan perangkat lunak engineering untuk pembuatan tampilan monitoring proses industri pada sistem Distributed Control System (DCS).</li>
+                <li>Melakukan pemeriksaan dan perbaikan grafik HMI agar sesuai dengan dokumen referensi dan spesifikasi proyek.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. Polines TV -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-pink" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="exp-badge is-pink">Pengalaman Organisasi</span>
+                  <h3 class="timeline-title">Staf Human Resources Development (HRD) — Polines TV</h3>
+                  <p class="timeline-org">Unit Kegiatan Mahasiswa Broadcasting · Politeknik Negeri Semarang</p>
+                </div>
+                <span class="pill pill-pink">2024 – 2025</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Membantu proses penerimaan anggota baru, termasuk mendukung kegiatan seleksi calon anggota.</li>
+                <li>Terlibat dalam kegiatan reorganisasi untuk membantu penataan posisi dan tanggung jawab anggota dalam organisasi.</li>
+                <li>Berpartisipasi dalam proses evaluasi dan penilaian awal calon anggota guna memastikan kesesuaian dengan kebutuhan divisi organisasi.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. Sharing Technology -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-blue" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="exp-badge">Pengalaman Kepanitiaan</span>
+                  <h3 class="timeline-title">Staff Humas &amp; Master of Ceremony (MC) — Sharing Technology</h3>
+                  <p class="timeline-org">Kepanitiaan Acara Teknologi</p>
+                </div>
+                <span class="pill pill-blue">November 2023 – Februari 2024</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Mengurus proses pengajuan dan persetujuan kegiatan dengan berkoordinasi kepada pihak terkait.</li>
+                <li>Menyiapkan dekorasi dan kebutuhan acara Sharing Technology serta bertugas sebagai pembawa acara (MC) dari awal hingga akhir.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. Pengajian Masyarakat Elektro -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-pink" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="exp-badge is-pink">Pengalaman Kepanitiaan</span>
+                  <h3 class="timeline-title">Staff Publikasi — Pengajian Masyarakat Elektro</h3>
+                  <p class="timeline-org">Kepanitiaan Kemahasiswaan Jurusan Teknik Elektro</p>
+                </div>
+                <span class="pill pill-pink">Februari – Maret 2024</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Menjalin kerja sama dengan media partner, membuat serta mengelola konten media sosial sebagai sarana promosi acara, dan menyebarluaskan informasi kegiatan.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         F. PROJECTS (8 PROYEK + FILTER + MODAL/LIGHTBOX)
+         =================================================================== -->
+    <section id="projects" class="section section-alt" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">05 — Proyek</span>
+            <h2 id="projectsHeading" class="section-title">Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-project-filter="all">Semua (8)</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-project-filter="academic">Akademik &amp; IoT (6)</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-project-filter="organization">Organisasi &amp; Broadcasting (2)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1. IoT Wind Detection -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · IoT"
+            data-proj-title="IoT-Based Strong Wind Detection & Early Warning System"
+            data-proj-role="Perancang Sistem IoT, Integrasi Sensor & Desain PCB"
+            data-proj-summary="Sistem pemantauan kecepatan angin real-time berbasis IoT untuk mendeteksi angin kencang (>62 km/jam) dengan notifikasi otomatis melalui Telegram Bot API, peringatan lokal menggunakan alarm buzzer/LED, serta desain PCB."
+            data-proj-result="Monitoring kecepatan angin real-time dengan peringatan dini otomatis melalui Telegram Bot API dan indikator buzzer/LED ketika ambang batas >62 km/jam terlewati."
+            data-proj-tools="ESP32, Anemometer Sensor, EasyEDA, IoT Cloud, Telegram Bot API, Web Dashboard"
+            data-proj-image="assets/images/project-iot.jpeg"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-iot.jpeg" alt="Dokumentasi proyek IoT-Based Strong Wind Detection & Early Warning System" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">IoT &amp; PCB</span>
+              </div>
+              <h3 class="project-title">IoT-Based Strong Wind Detection &amp; Early Warning System</h3>
+              <p class="project-desc">
+                Sistem pemantauan kecepatan angin real-time berbasis IoT (&gt;62 km/jam) dengan notifikasi Telegram Bot API, alarm buzzer/LED, dan desain PCB.
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">ESP32</li>
+                <li class="tag">Anemometer Sensor</li>
+                <li class="tag">EasyEDA</li>
+                <li class="tag">Telegram Bot API</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. RF Network Coverage -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · RF & Seluler"
+            data-proj-title="RF Network Coverage Optimization & Drive Test Analysis"
+            data-proj-role="RF Planning & Drive Test Analysis"
+            data-proj-summary="Perencanaan dan optimasi cakupan sinyal seluler 4G LTE pada 10 titik site menggunakan Atoll, disertai evaluasi kualitas sinyal 3G (parameter RSCP dan Ec/No) di rute lapangan menggunakan TEMS Investigation."
+            data-proj-result="Peta prediksi cakupan 4G LTE untuk 10 titik site serta hasil analisis kualitas sinyal 3G (RSCP, Ec/No) untuk mengidentifikasi area sinyal lemah di rute pengukuran."
+            data-proj-tools="Atoll, TEMS Investigation"
+            data-proj-image="assets/images/project-rf.png"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-rf.png" alt="Dokumentasi proyek RF Network Coverage Optimization & Drive Test Analysis" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">RF Optimization</span>
+              </div>
+              <h3 class="project-title">RF Network Coverage Optimization &amp; Drive Test Analysis</h3>
+              <p class="project-desc">
+                Perencanaan dan optimasi sinyal seluler 4G LTE pada 10 titik site serta evaluasi kualitas sinyal 3G (RSCP, Ec/No) di rute lapangan.
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">Atoll</li>
+                <li class="tag">TEMS Investigation</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. 2.4 GHz Microstrip Antenna -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · Desain Antena"
+            data-proj-title="2.4 GHz Circular Patch Microstrip Antenna Design for Wi-Fi"
+            data-proj-role="Perancang & Simulasi Antena 3D"
+            data-proj-summary="Perancangan dan simulasi 3D antena mikrostrip circular patch menggunakan teknik inset feed pada frekuensi kerja 2,4 GHz untuk aplikasi Wi-Fi, berfokus pada pencapaian return loss (S11) optimal dan pola radiasi."
+            data-proj-result="Model antena 3D teroptimasi pada frekuensi 2,4 GHz dengan parameter return loss (S11) dan pola radiasi yang memenuhi target performa Wi-Fi."
+            data-proj-tools="CST Studio Suite"
+            data-proj-image="assets/images/project-antena.png"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-antena.png" alt="Dokumentasi proyek 2.4 GHz Circular Patch Microstrip Antenna Design for Wi-Fi" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">Antena 2,4 GHz</span>
+              </div>
+              <h3 class="project-title">2.4 GHz Circular Patch Microstrip Antenna Design for Wi-Fi</h3>
+              <p class="project-desc">
+                Perancangan dan simulasi 3D antena mikrostrip circular patch teknik inset feed pada frekuensi 2,4 GHz untuk optimalisasi return loss (S11) dan pola radiasi.
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">CST Studio Suite</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Network Architecture Design UNNES -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · Arsitektur Jaringan"
+            data-proj-title="Network Architecture Design for Electrical Engineering Buildings (E6 & E8 UNNES)"
+            data-proj-role="Perancang Topologi & Konfigurasi Jaringan"
+            data-proj-summary="Perancangan topologi jaringan hierarkis multi-lantai antar-gedung (E6 & E8 UNNES) dengan jalur redundansi untuk menghubungkan ruang akademik, laboratorium, dan ruang server secara andal."
+            data-proj-result="Desain arsitektur jaringan terstruktur dengan segmentasi VLAN, skema subnetting, routing & switching, serta jalur cadangan antar-gedung."
+            data-proj-tools="Cisco Packet Tracer, Routing & Switching, VLAN"
+            data-proj-image="assets/images/project-jaringan.png"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-jaringan.png" alt="Dokumentasi proyek Network Architecture Design Gedung E6 & E8 UNNES" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">Network Design</span>
+              </div>
+              <h3 class="project-title">Network Architecture Design for Electrical Engineering Buildings (E6 &amp; E8 UNNES)</h3>
+              <p class="project-desc">
+                Perancangan topologi hierarkis multi-lantai antar-gedung dengan jalur redundansi untuk menghubungkan ruang akademik, lab, dan server.
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">Cisco Packet Tracer</li>
+                <li class="tag">Routing &amp; Switching</li>
+                <li class="tag">VLAN</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. FTTH Optical Network -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · Serat Optik"
+            data-proj-title="Fiber To The Home (FTTH) Optical Network Design & Simulation"
+            data-proj-role="Perancang & Simulasi Jalur Serat Optik"
+            data-proj-summary="Simulasi jalur jaringan Fiber To The Home (FTTH) dari Optical Line Terminal (OLT) hingga Optical Network Terminal (ONT) menggunakan splitter 1x4 pada ODC dan 1x8 pada ODP, beserta validasi redaman dan Bit Error Rate (BER)."
+            data-proj-result="Validasi kelayakan link optik end-to-end antara OLT dan ONT berdasarkan anggaran daya (redaman) dan nilai Bit Error Rate (BER)."
+            data-proj-tools="OptiSystem"
+            data-proj-image="assets/images/project-ftth.jpeg"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-ftth.jpeg" alt="Dokumentasi proyek Fiber To The Home (FTTH) Optical Network Design & Simulation" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">Fiber Optik FTTH</span>
+              </div>
+              <h3 class="project-title">Fiber To The Home (FTTH) Optical Network Design &amp; Simulation</h3>
+              <p class="project-desc">
+                Simulasi jalur jaringan serat optik dari OLT hingga ONT menggunakan splitter 1x4 (ODC) dan 1x8 (ODP) serta validasi redaman dan Bit Error Rate (BER).
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">OptiSystem</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Linux Server & Docker -->
+          <article
+            class="card project-card reveal"
+            data-project-category="academic"
+            data-proj-category-label="Proyek Akademik · Linux & Container"
+            data-proj-title="Linux Server Administration & Containerized Web Deployment"
+            data-proj-role="Administrator Server Linux & Container"
+            data-proj-summary="Pengelolaan server Linux terisolasi menggunakan kontainer Docker untuk menjalankan stack Apache, PHP, MySQL, phpMyAdmin, dan WordPress, dilengkapi layanan FTP server (vsftpd) serta manajemen DNS lokal (BIND9 & Webmin)."
+            data-proj-result="Lingkungan web deployment modular berbasis kontainer yang berjalan terisolasi bersama layanan transfer file FTP dan resolusi DNS lokal."
+            data-proj-tools="Docker, Kali Linux, Webmin, BIND9"
+            data-proj-image="assets/images/project-linux.png"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-linux.png" alt="Dokumentasi proyek Linux Server Administration & Containerized Web Deployment" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-blue">Akademik</span>
+                <span class="pill pill-pink">Linux &amp; Docker</span>
+              </div>
+              <h3 class="project-title">Linux Server Administration &amp; Containerized Web Deployment</h3>
+              <p class="project-desc">
+                Pengelolaan server Linux terisolasi menggunakan kontainer Docker (Apache, PHP, MySQL, phpMyAdmin, WordPress), server FTP (vsftpd), dan DNS lokal (BIND9 &amp; Webmin).
+              </p>
+              <ul class="tag-list compact" aria-label="Tools proyek">
+                <li class="tag">Docker</li>
+                <li class="tag">Kali Linux</li>
+                <li class="tag">Webmin</li>
+                <li class="tag">BIND9</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Wisuda ke-54 Polines -->
+          <article
+            class="card project-card reveal"
+            data-project-category="organization"
+            data-proj-category-label="Proyek Organisasi · Polines TV (2025)"
+            data-proj-title="Wisuda ke-54 Politeknik Negeri Semarang (2025)"
+            data-proj-role="Switcher — Live Multi-Camera Broadcast"
+            data-proj-summary="Bertugas sebagai Switcher dalam produksi siaran langsung Wisuda ke-54 Politeknik Negeri Semarang, mengoperasikan perangkat video switcher untuk mengatur perpindahan sudut pandang multi-kamera secara real-time."
+            data-proj-result="Transisi multi-kamera selama siaran langsung berlangsung lancar, responsif mengikuti jalannya prosesi acara."
+            data-proj-tools="Video Switcher, Live Multi-Camera, Polines TV"
+            data-proj-image="assets/images/project-wisuda.jpeg"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-wisuda.jpeg" alt="Dokumentasi proyek Wisuda ke-54 Politeknik Negeri Semarang 2025" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-pink">Organisasi</span>
+                <span class="pill pill-blue">Switcher · 2025</span>
+              </div>
+              <h3 class="project-title">Wisuda ke-54 Politeknik Negeri Semarang (2025)</h3>
+              <p class="project-desc">
+                Bertugas sebagai Switcher yang mengoperasikan perangkat video switcher untuk mengatur perpindahan sudut pandang multi-kamera secara real-time saat siaran langsung.
+              </p>
+              <ul class="tag-list compact" aria-label="Peran proyek">
+                <li class="tag">Video Switcher</li>
+                <li class="tag">Live Broadcast</li>
+                <li class="tag">Polines TV</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Dies Natalis ke-42 Polines -->
+          <article
+            class="card project-card reveal"
+            data-project-category="organization"
+            data-proj-category-label="Proyek Organisasi · Polines TV (2024)"
+            data-proj-title="Dies Natalis Politeknik Negeri Semarang ke-42 (2024)"
+            data-proj-role="Director — Live Show Direction & Koordinasi Kru"
+            data-proj-summary="Bertindak sebagai Director pada perayaan Dies Natalis Politeknik Negeri Semarang ke-42, mengarahkan alur siaran langsung, menginstruksikan pengambilan gambar sesuai rundown, serta mengoordinasi kru dan administrasi tim produksi."
+            data-proj-result="Alur siaran langsung dan koordinasi antar-kru berjalan terstruktur sesuai rundown acara Dies Natalis ke-42."
+            data-proj-tools="Show Direction, Rundown Control, Koordinasi Kru, Polines TV"
+            data-proj-image="assets/images/project-diesnatalis.jpeg"
+          >
+            <div class="project-thumb">
+              <img src="assets/images/project-diesnatalis.jpeg" alt="Dokumentasi proyek Dies Natalis Politeknik Negeri Semarang ke-42 2024" width="640" height="380" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="pill pill-pink">Organisasi</span>
+                <span class="pill pill-blue">Director · 2024</span>
+              </div>
+              <h3 class="project-title">Dies Natalis Politeknik Negeri Semarang ke-42 (2024)</h3>
+              <p class="project-desc">
+                Bertindak sebagai Director yang mengarahkan alur siaran langsung, pengambilan gambar sesuai rundown, serta koordinasi kru dan administrasi tim produksi.
+              </p>
+              <ul class="tag-list compact" aria-label="Peran proyek">
+                <li class="tag">Show Director</li>
+                <li class="tag">Koordinasi Kru</li>
+                <li class="tag">Polines TV</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft project-detail-btn">
+                  Lihat Detail &amp; Gambar
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         G. CERTIFICATES
+         =================================================================== -->
+    <section id="certificates" class="section" aria-labelledby="certificatesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 — Sertifikasi</span>
+          <h2 id="certificatesHeading" class="section-title">Certificates</h2>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Sertifikat 1 -->
+          <article class="card cert-card reveal">
+            <div class="cert-icon tone-blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="cert-content">
+              <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sm btn-soft cert-preview-btn"
+              data-cert-title="CCNA: Switching, Routing, and Wireless Essentials"
+              data-cert-issuer="Cisco Networking Academy"
+              data-cert-desc="Sertifikasi Cisco Networking Academy yang mencakup arsitektur switching, konfigurasi VLAN, routing, keamanan lapisan 2, dan konsep dasar jaringan wireless."
+              data-cert-image="assets/images/sertifikat-srwe.png"
+            >
+              Detail Sertifikat
+            </button>
+          </article>
+
+          <!-- Sertifikat 2 -->
+          <article class="card cert-card reveal">
+            <div class="cert-icon tone-pink" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="cert-content">
+              <h3>CCNA: Enterprise Networking, Security, and Automation</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sm btn-soft cert-preview-btn"
+              data-cert-title="CCNA: Enterprise Networking, Security, and Automation"
+              data-cert-issuer="Cisco Networking Academy"
+              data-cert-desc="Sertifikasi Cisco Networking Academy mengenai skalabilitas jaringan enterprise, OSPF, ACL, keamanan jaringan, WAN, serta konsep otomatisasi jaringan."
+              data-cert-image="assets/images/sertifikat-ensa.png"
+            >
+              Detail Sertifikat
+            </button>
+          </article>
+
+          <!-- Sertifikat 3 -->
+          <article class="card cert-card reveal">
+            <div class="cert-icon tone-blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="cert-content">
+              <h3>Linux Unhatched</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sm btn-soft cert-preview-btn"
+              data-cert-title="Linux Unhatched"
+              data-cert-issuer="Cisco Networking Academy"
+              data-cert-desc="Pengenalan dasar sistem operasi Linux, navigasi direktori, manajemen file, izin akses, dan perintah dasar command-line."
+              data-cert-image="assets/images/sertifikat-linux.png"
+            >
+              Detail Sertifikat
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         H. CONTACT
+         =================================================================== -->
+    <section id="contact" class="section section-alt" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 — Hubungi Saya</span>
+          <h2 id="contactHeading" class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Terbuka untuk diskusi seputar telekomunikasi, jaringan komputer, IoT, maupun produksi penyiaran.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card reveal">
+            <h3>Informasi Kontak</h3>
+            <p class="contact-lead">
+              Hubungi saya melalui email atau LinkedIn untuk keperluan komunikasi, diskusi, maupun peluang kerja sama.
+            </p>
+
+            <div class="email-copy-box">
+              <div>
+                <span class="contact-item-label">Email</span>
+                <strong id="emailAddress">dinaameliamaajid@gmail.com</strong>
+              </div>
+              <button type="button" class="btn btn-sm btn-primary" id="copyEmailBtn" aria-label="Salin alamat email dinaameliamaajid@gmail.com">
+                Salin Email
+              </button>
+            </div>
+
+            <ul class="social-list">
+              <li>
+                <a href="https://www.linkedin.com/in/dina-a-maajid/" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">linkedin.com/in/dina-a-maajid ↗</span>
+                </a>
+              </li>
+              <li>
+                <div class="social-link static-item">
+                  <span class="social-name">Domisili</span>
+                  <span class="social-handle">Semarang, Jawa Tengah</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate>
+            <h3>Kirim Pesan</h3>
+            <p class="form-helper">
+              Tertarik berdiskusi atau berkolaborasi? Isi formulir di bawah ini untuk langsung terhubung ke email saya.
+            </p>
+
+            <div class="form-field">
+              <label for="senderName">Nama Anda</label>
+              <input type="text" id="senderName" name="name" placeholder="Nama lengkap Anda" required autocomplete="name" />
+            </div>
+
+            <div class="form-field">
+              <label for="senderEmail">Email Anda</label>
+              <input type="email" id="senderEmail" name="email" placeholder="nama@perusahaan.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-field">
+              <label for="senderSubject">Subjek</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Kolaborasi Proyek / Peluang Karier" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tuliskan pesan singkat Anda..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       MODAL / LIGHTBOX DETAIL PROYEK
+       ===================================================================== -->
+  <dialog id="projectModal" class="detail-dialog" aria-labelledby="projectModalTitle">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <span class="pill pill-blue" id="projectModalCategory">Proyek</span>
+        <button type="button" class="dialog-close" id="closeProjectModal" aria-label="Tutup detail proyek">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <figure class="dialog-media">
+        <img id="projectModalImage" src="assets/images/project-iot.jpeg" alt="Pratinjau gambar proyek" width="640" height="380" />
+      </figure>
+
+      <h3 id="projectModalTitle" class="dialog-title">Judul Proyek</h3>
+      <p class="dialog-role" id="projectModalRole"></p>
+      <p class="dialog-desc" id="projectModalSummary"></p>
+
+      <div class="dialog-result-box">
+        <strong>Hasil &amp; Pencapaian:</strong>
+        <p id="projectModalResult"></p>
+      </div>
+
+      <div class="dialog-tools-wrap">
+        <span class="dialog-tools-label">Tools &amp; Teknologi:</span>
+        <ul class="tag-list compact" id="projectModalTools"></ul>
+      </div>
+
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-soft btn-sm" id="closeProjectModalSecondary">Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- =====================================================================
+       MODAL DETAIL SERTIFIKAT
+       ===================================================================== -->
+  <dialog id="certModal" class="detail-dialog" aria-labelledby="certModalTitle">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <span class="pill pill-pink">Sertifikat Resmi</span>
+        <button type="button" class="dialog-close" id="closeCertModal" aria-label="Tutup detail sertifikat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <figure class="dialog-media dialog-media-contain">
+        <img id="certModalImage" src="assets/images/sertifikat-srwe.png" alt="Pratinjau sertifikat" width="800" height="560" />
+      </figure>
+      <h3 id="certModalTitle" class="dialog-title">Judul Sertifikat</h3>
+      <p class="dialog-role" id="certModalIssuer">Penerbit</p>
+      <p class="dialog-desc" id="certModalDesc">Deskripsi sertifikat.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-soft btn-sm" id="closeCertModalSecondary">Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION (COPY EMAIL)
+       ===================================================================== -->
+  <div id="toastNotification" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Dina Amelia Maajid. Personal Digital CV.
+      </p>
+      <p class="footer-meta">D4 Teknik Telekomunikasi &middot; Semarang</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
