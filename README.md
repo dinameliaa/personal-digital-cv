@@ -19,10 +19,3 @@ personal-digital-cv/
 ├── robots.txt
 ├── sitemap.xml
 └── .gitignore
-```
-
-
-## Live Demo & Deployment
-
-Website ini di-host secara publik menggunakan **Vercel** dan terhubung dengan repository GitHub ini:
-- **Live Website:** https://link-vercel-kamu.vercel.app
