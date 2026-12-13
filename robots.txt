@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # [ISI DATA ANDA]: Ganti domain sesuai alamat Vercel atau domain pribadi Anda
-Sitemap: https://username-anda.vercel.app/sitemap.xml
+Sitemap: https://personal-digital-cv-dinamelia.vercel.app/sitemap.xml
